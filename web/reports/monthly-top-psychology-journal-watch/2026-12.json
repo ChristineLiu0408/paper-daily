@@ -1,0 +1,1728 @@
+{
+  "watch_id": "monthly-top-psychology-journal-watch",
+  "part_name": "Monthly Top Psychology Journal Watch",
+  "frequency": "monthly",
+  "generated_at": "2026-12-01T12:51:57.860364+00:00",
+  "since_days": 31,
+  "source_count": 18,
+  "successful_source_count": 18,
+  "failed_source_count": 0,
+  "skipped_source_count": 0,
+  "raw_entry_count": 141,
+  "candidate_count": 12,
+  "source_results": [
+    {
+      "source": "Journal of Personality and Social Psychology",
+      "source_type": "journal",
+      "raw_count": 9,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Personality and Social Psychology Bulletin",
+      "source_type": "journal",
+      "raw_count": 18,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Journal of Experimental Social Psychology",
+      "source_type": "journal",
+      "raw_count": 8,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Journal of Experimental Psychology: General",
+      "source_type": "journal",
+      "raw_count": 2,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Journal of Experimental Psychology: Applied",
+      "source_type": "journal",
+      "raw_count": 4,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Psychological Science",
+      "source_type": "journal",
+      "raw_count": 5,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Psychological Review",
+      "source_type": "journal",
+      "raw_count": 4,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Psychological Bulletin",
+      "source_type": "journal",
+      "raw_count": 1,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "American Psychologist",
+      "source_type": "journal",
+      "raw_count": 4,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Perspectives on Psychological Science",
+      "source_type": "journal",
+      "raw_count": 11,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Current Directions in Psychological Science",
+      "source_type": "journal",
+      "raw_count": 1,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Current Opinion in Psychology",
+      "source_type": "journal",
+      "raw_count": 17,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Social Psychological and Personality Science",
+      "source_type": "journal",
+      "raw_count": 5,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "European Journal of Social Psychology",
+      "source_type": "journal",
+      "raw_count": 12,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "British Journal of Social Psychology",
+      "source_type": "journal",
+      "raw_count": 12,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Journal of Social and Personal Relationships",
+      "source_type": "journal",
+      "raw_count": 10,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "The Journal of Positive Psychology",
+      "source_type": "journal",
+      "raw_count": 5,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    },
+    {
+      "source": "Journal of Happiness Studies",
+      "source_type": "journal",
+      "raw_count": 13,
+      "failed": false,
+      "skipped": false,
+      "failure_count": 0
+    }
+  ],
+  "raw_records": [
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "The impact of emotional and cognitive pathways on the support and priority of climate policy.",
+      "source": "Journal of Experimental Psychology: Applied",
+      "link": "https://psycnet.apa.org/record/2028-61031-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "emotional"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Standard dyadic data contain only between-dyad effects.",
+      "source": "Psychological Review",
+      "link": "https://psycnet.apa.org/record/2028-60810-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Neutrality Is Not Benign: White Respondents’ Neutral Feelings About Interactions With Black Partners Predict Worse Interaction Outcomes",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261497427?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Gender Stereotypes, Identity, and Occupational Interests: Testing Pathways of Balanced Identity Development in Adolescents’ Gender Cognitions",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261507117?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "From Dad to Ally: How Men’s Contact With Daughters Shapes Their Support for Gender Equality",
+      "source": "Social Psychological and Personality Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/19485506261508534?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender",
+        "equality"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Identifying With “Fourth Love”: Childhood Gender Nonconformity, Gender Incongruence, and Power Dynamics in Intimate Relationships",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261512496?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationships",
+        "intimate",
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "governance_society",
+      "title": "Norm Enforcement in Online Settings: Conflict‐Discouraging Community Guidelines Favour Ostracism Over Confrontation",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70139?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The foreign language effect on moral judgements of blameworthy and praiseworthy behaviours across moral foundations",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70157?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "The World Through Gun Sights: Well-Being Tradeoffs From Firearms Among American Gun Owners",
+      "source": "Social Psychological and Personality Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/19485506261508899?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "well-being"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Rhetorical legitimation of socio‐exclusive positions online: Advocating for deportation on Twitter in the wake of the Moria camp fire",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70161?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Registered Report: Does the Relationship Between Intellectual Humility and Argument Quality Sensitivity Depend on Motivation and Cognitive Capacity?",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261504139?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Less Human in Herds: Social Crowding Contributes to Dehumanization",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261505279?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Sources of Relationship‐Specific Intellectual Humility: Respect, Empathy and Safety",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70138?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship",
+        "empathy"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter Artificial Intelligence Influence",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261506408?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Rhetorical constructions of authoritarianism in parliamentary discourse: Consequences for (local) partisan politics and (distal) ideological implications",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70158?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Modesty Predicts Lower Support for Manosphere Figures via Relative Deprivation: An Integrative Personality‐Social Psychological Approach",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70136?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Social identities as conduits for harm: Inequality and secondary stressors among minority ethnic mothers during the COVID‐19 pandemic",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70159?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social",
+        "inequality"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Responsible Consumption Reshapes Romantic Commitment: From Relationship Satisfaction to Willingness to Sacrifice",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70137?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Moral Motive Attributions Drive Desires for Dialogue Over Punishment",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261504850?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Keeping Score, Feeling Poor: Exchange Orientation Predicts Lower Relationship Satisfaction Through Diminished Gratitude",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261504853?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Taking Stock of Social Identity and Self-Categorization Theories: Exploring Points of Tension Between Contemporary Research and Foundational Principles",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261498814?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Movies’ Content Features Predict the Personalities of Their Fans",
+      "source": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261498023?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "From Intelligence to Attention Control: Are We Discovering New Cognitive Abilities or Renaming Old Ones?",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261496285?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Evaluating the Ecological Validity and Mechanism of a Generative Model-Based Decomposition of Affective Variability",
+      "source": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261496284?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Commentary: Abortion Attitudes and Laws Are About Gender Beliefs and Gender Inequality",
+      "source": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261505374?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender",
+        "inequality"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Threatened, Distressed, Aggrieved: Experimental Evidence That Masculinity Threat Produces Manosphere Grievance Among High‐Identifying Men",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70140?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The when, who, why, and how of crocodile tears: Manipulative crying is associated with specific situations, traits, motivations, and expressive behaviors.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-59264-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Bristol Unrest of Summer 2024: Extending Understanding Through the Concept of Crowd Action as Embodied Identity Argumentation",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70134?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "consumer_marketing",
+      "title": "Skin visibility in yoga advertising: Effects on visual attention, perceptions, and participation interest.",
+      "source": "Journal of Experimental Psychology: Applied",
+      "link": "https://psycnet.apa.org/record/2028-59835-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Perceived Exposure to Gender‐Related Online Content: Associations With Gender Identification and Perceived Gender Conflict Vary by Valence and Target",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70135?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Cycles of discourse, speech dysfluency, and active inference.",
+      "source": "Psychological Review",
+      "link": "https://psycnet.apa.org/record/2028-60411-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "A generalized life motion mechanism supports invariant directional coding of local biological kinematics in humans.",
+      "source": "Journal of Experimental Psychology: General",
+      "link": "https://psycnet.apa.org/record/2028-59267-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Existential Function of Spiritual Yearning",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261501583?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "mind_acceptance",
+      "title": "Speaking From the Self: How State Authenticity Increases Subjective Agency and Challenging Voice",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261501581?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Paternalistic Helping Toward Older Adults: Essentialist Beliefs About Aging as a Cognitive Basis and Potential Interventions",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261499861?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Drinking and the Good Life: A Daily Diary Study",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261502633?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Positive​ Feelings and Adolescent Drug Use",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01139-8",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Role of U.S.-Based Professional Societies in Advancing and Creating Space for Global Psychological Science",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261482038?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "mind_acceptance",
+      "title": "Surprise Resets the Mind: An Adaptive Online Reset in Working Memory Selection",
+      "source": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261495567?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Regulating for Others’ Sake: An Integrative Framework of Prosocial Emotion Regulation",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261484103?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "emotion"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "In Defense of Loneliness: The Adaptive Functions of a Misunderstood State",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261487989?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "loneliness"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Financial Well-Being of Older Adults: A Bibliometric Analysis of Knowledge Structure, Thematic Evolution, and Emerging Trends",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01136-x",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "well-being"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "mind_acceptance",
+      "title": "Evolved Equity but Inequity in the Household? Reviewing Evolutionary Accounts of Fairness",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261482029?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Effects of Online Self-Help Resilience Intervention Programme on Mental and Physical Health in College Students: A Randomized Controlled Trial",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01141-0",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Correction to: Profiles, Transitions, and Associated Factors of Dual-Factor Mental Health in Older Adults",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01134-z",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "mental health"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Bidirectional Relations Between Parenting, Core Self-Evaluation and Adolescent Well-Being: A Within-Person Analysis",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01140-1",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "well-being"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Intersectional experiences of LGBTQ+ people of color: Comparing single-axis, cross-axis, and multiaxis microaggressions.",
+      "source": "American Psychologist",
+      "link": "https://psycnet.apa.org/record/2028-57994-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Historical narratives and populist power: Identity continuity and ontological security in political rhetoric",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70156?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Uncovering internal sensory evidence reveals the nature of confidence computation in multi-alternative perceptual decision making.",
+      "source": "Psychological Review",
+      "link": "https://psycnet.apa.org/record/2028-57020-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "The Solo Rainbow: A Descriptive Examination of Single People’s Well-Being Across Sexual Identities",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01138-9",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "well-being"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Corruption perceptions predict conspiracy beliefs more strongly in low‐corruption contexts",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70155?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "A History of Childhood Maltreatment and Marital Functioning: A Dyadic Latent Profile Analysis",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261509289?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Gender bias in stereotypes of autism: Assessing the non‐prototypicality of autistic women within the autistic group",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70154?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Support Relative to Strain in the College Years: Examining Long-term Mental Health Implications",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261504932?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "mental health"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Mixed-Methods Randomized Controlled Trial of a Culturally and Theologically Adapted Forgiveness Group Intervention for Individuals Struggling with Addiction",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01137-w",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "A Mixed-Method Examination of Parents’ Alcohol Harm-Reduction Messages to Their Emerging Adult Children",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261505924?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Moral Convictions on the Move: Abortion Ballot Outcomes and Migration Motivation",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261496325?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "If You Follow, Will I Tell You? Associations Between Interpersonal Movement Synchrony, Perceived Closeness, and Expressivity",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261508552?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "interpersonal",
+        "closeness"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Erratum to “Mentoring Trainees With Lived Experience of Psychopathology: A Strengths-Based, Cultural-Humility Framework for Psychological Scientists”",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261508055?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Considerations of Military Couples’ Relationship Satisfaction: A Systematic Review",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261504160?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The structure and history of English words that describe people.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-54631-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Navigating divorce and partner bereavement: Personality and trajectories of change in life satisfaction and mental health.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-54637-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "mental health"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Examining the gender-equality paradox in values using a new measure of value-based gender typicality.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-54632-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender",
+        "equality"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "A systematic investigation of age–gender intersectional stereotypes and their consequences.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-54649-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "When Success Feels Authentic: A Feasibility-Based Account",
+      "source": "Social Psychological and Personality Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/19485506261504615?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Terrorism Frays Morality: The Effects of the 2022 Istanbul Bombing on Moral Foundations, Generosity, and Cooperation",
+      "source": "Social Psychological and Personality Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/19485506261503120?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Interparental (In)Congruence in Parenting and Adolescent Mental Health: The Use of Polynomial Regression and Response Surface Analysis",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01131-2",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "mental health"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "mind_acceptance",
+      "title": "Evolving Norms of Market Fairness: Stable Mechanisms and Shifting Standards in a Contemporary Replication of Kahneman et al. (1986)",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261495988?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Adopting a Multidimensional Approach to Assessing Contextual Predictors of Regional Implicit Gender-Career Stereotyping",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261493666?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Who is perceived as vulnerable? The role of gender conformity cues and explicit sexual orientation",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70153?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "gender"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "When Neighbourhood Norms Matter: Understanding the Drivers of Pro‐ and Anti‐LGBTI Actions in Türkiye",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70132?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Individual and Social Benefits of Confronting Sexism With Humor",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70129?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Standing By and Losing Humanity: Self–Other Asymmetries in Moral Evaluation and Dehumanization Following Prosocial Inaction",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70133?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The more, the better? Evidence of parallel growth in intergroup contact quantity and quality over time.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-54010-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Older yet faster: Representational development explains accelerated semantic processing in older adults.",
+      "source": "Psychological Review",
+      "link": "https://psycnet.apa.org/record/2028-52259-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Nostalgia as a relational catalyst for gift giving.",
+      "source": "Journal of Experimental Psychology: Applied",
+      "link": "https://psycnet.apa.org/record/2028-52820-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relational"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Mismatches Between Talent Identification and Development Models: Why Their Distinct Natures Must Be Nurtured",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261491750?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "‘Flooding’ using disinformation",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70151?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Increasing Support for Humanitarian Aid to Palestinian Civilians During the Israel–Gaza War Through Ideologically Tailored Social-Media Campaigns",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261496955?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Existential Positive Psychology as an Integrative Evidence-based Paradigm: Theory, Advances, and Future Directions",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01116-1",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "What do experiences of hope feel like? A mixed-method approach",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2744565?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Transnational voting as collective action in liminal occasion: Examination of political mobilization of non‐resident Turkish citizens in Germany",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70152?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Recasting Psychopathology Mechanisms as Traits",
+      "source": "Current Directions in Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09637214261482051?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Peer Neglect, Maladaptive Self-Cognition, and Adolescent Somatic Symptoms: A Cross-Lagged Panel Analysis",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261504597?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Concurrent and Longitudinal Associations Between Childhood Trauma, Attachment and Relationship Satisfaction in Couples",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261496961?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relationship",
+        "attachment"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Aspiring for Self-expression Predicts Prospective Increases in Meaning in Life and Decreases in Striving for Power: A Three-Wave Longitudinal Study",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01133-0",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "meaning in life"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Why Do We Value the Feeling of Meaning in Life? Critiquing Evolutionary Accounts",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261489588?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "meaning in life"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Who are we? Children's national and European identities and inclusion of minorities",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70150?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "When Social Change Feels Threatening: Multiple Pathways to Reactionary Politicized Identification and Collective Action",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70131?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Waking Up to the Working Day Ahead: A Diary Study on the Role of Flow in Linking Morning Anticipatory Appraisals to Recovery",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01112-5",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Reimagining violence: Social representations, emotions and the politics of resistance",
+      "source": "British Journal of Social Psychology",
+      "link": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjso.70148?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "On Historical Sundown Towns and Racial Bias",
+      "source": "Social Psychological and Personality Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/19485506261495995?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Longitudinal Dynamics of Inner Peace: A 2-Wave Outcome-Wide Assessment of its Association with 55 Other Flourishing Variables in the Global Flourishing Study",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01127-y",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Is There an Innate Face-Detection Module in the Human Newborn? A Systematic Review, Meta-Analysis, and Theoretical Examination of the Newborn Face Preference and Its Implications",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261481066?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Individual, interpersonal, and socioeconomic predictors of divorce: A 12-year prospective study.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-52236-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "interpersonal"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "gender_equality",
+      "title": "Humanlike Self-Enhancement and Self-Protection in Generative Pre-Trained Transformer-Based AI Agents: Of Overclaiming and the Self-Serving Bias",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261499423?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "AI agents"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Disgust at Tainted Souls: Testing the Character Hypothesis of Disgust Through Descriptions of Dark Personality Traits",
+      "source": "European Journal of Social Psychology",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.70130?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Compassionate and Self-Critical Self-Relating Following Interpersonal Trauma: Differential Associations With Cognitive Emotion Regulation and Interpersonal Competence",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261507121?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "interpersonal",
+        "emotion"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Gambler’s Fallacy Fallacy Fallacy (Commentary on Xiang et al., 2025)",
+      "source": "Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/09567976261490829?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Group Membership as a Predictor of Subjective Wellbeing Among Empty-Nest Parents",
+      "source": "Journal of Happiness Studies",
+      "link": "https://link.springer.com/article/10.1007/s10902-026-01132-1",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "wellbeing"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Flourishing-centered AI: designing AI for the multiple goods and tensions of living well",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2758626?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "A comparison of the GQ-6 and GQ-5 Ukrainian versions of the gratitude questionnaire across refugees and not-displaced",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2752176?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Role of the Disintegration Trait in Everyday Situation Perception",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261491417?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The Big Three of Character",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2758615?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Being good and doing good: a cross-national study of character strengths and prosocial behaviors in Wave 1 of the Global Flourishing Study",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2744143?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Because You Know They Like Me So: Examining the Accuracy of Dyadic and Triadic Meta-Liking Judgments in Initial Social Encounters",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261496741?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "When consensus can change hearts and minds: Sacred values and edge cases.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-50156-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "health_mental_health",
+      "title": "Uncovering the structure of psychopathology discourse in online mental health communities.",
+      "source": "American Psychologist",
+      "link": "https://psycnet.apa.org/record/2028-49777-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "mental health"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Systemic Neglect of Individual-Structure Interplay: Interlevel Cycles of Invisibility, Ignorance, and Denial Perpetuate Racism",
+      "source": "Perspectives on Psychological Science",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/17456916261487987?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Speech categorization consistency is robustly associated with receptive oral language performance.",
+      "source": "Journal of Experimental Psychology: General",
+      "link": "https://psycnet.apa.org/record/2028-50036-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Self-esteem and social relationships: A meta-analytic review of longitudinal studies with continuous time modeling.",
+      "source": "Psychological Bulletin",
+      "link": "https://psycnet.apa.org/record/2028-50181-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social",
+        "relationships"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Helping Insecurely Attached People Regulate Negative Emotions: The Moderating Role of Romantic Partners’ Support on the Effect of Attachment on Appraisal and Eating",
+      "source": "Journal of Social and Personal Relationships",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/02654075261503337?af=R",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "attachment"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Experimental evidence of stigma for nonmonogamy targeting heterosexual, lesbian, and gay prospective parents.",
+      "source": "Journal of Experimental Psychology: Applied",
+      "link": "https://psycnet.apa.org/record/2028-49504-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "gender_equality",
+      "title": "Experiences of discrimination, sociocultural connection, and psychosocial well-being in a nationally representative sample of refugees in the United States.",
+      "source": "American Psychologist",
+      "link": "https://psycnet.apa.org/record/2028-49781-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "well-being"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Communicating emotion through drawings across cultures.",
+      "source": "Journal of Personality and Social Psychology",
+      "link": "https://psycnet.apa.org/record/2028-49729-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "emotion"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Adolescent flourishing is relational: Everyday connection shapes stress, compassion, and purpose.",
+      "source": "American Psychologist",
+      "link": "https://psycnet.apa.org/record/2028-50169-001",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "relational"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "“Social” artificial intelligence? When interactions with AI conversational agents feel social and why it matters",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002381?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "AI",
+        "conversational agents"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "When racial violence becomes personal: how racial mega-threats transfer across racially stigmatized groups",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001514?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "consumer_marketing",
+      "title": "Virtual reality along the customer journey: Thinking, feeling, doing, and experiencing",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002307?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Towards natural behaviour processing for the representation and prediction of digital behaviour",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002356?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "mind_acceptance",
+      "title": "The social life of robots: How body, mind, and social roles shape people’s responses to robots",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600240X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "robots"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The search orientation framework: How consumers start, switch, and stop in AI-mediated search",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002113?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The role of intentions in punishment and compensatory decision-making",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001587?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The effects of outgroup malleability and change motivation perceptions on collective action intentions",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001551?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "The BOSS framework: Understanding everyday negotiations through b ackground, o pportunities, s tructural concerns, and s ensemaking",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002290?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Synthetic data and digital twins: The hype, the facts, the promise",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002277?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "consumer_marketing",
+      "title": "Some chips with that?: Consumer psychology at the interface of technology and food",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002320?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Selecting a negotiating counterpart: Towards A science of discernment",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002435?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of omission and commission errors when using generative AI in behavioral science research",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002319?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of counter-stereotypical AI when it replaces human contact",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002253?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Relating to AI: A relationship-orientation view of its impact on humans",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600237X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Registered report: (too) many faces, many times - investigating the interplay between portrait set size and presentation frequency in the other-race effect",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001575?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Prototypes of Sexual Harassers",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001563?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "Minds, machines, and medicine: AI technologies across health domains",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002344?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Metaperception in negotiation",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002423?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Empathy and emotion regulation in psychopathy: What we know, what we don't know, and what we can do about it",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002332?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "emotion",
+        "empathy"
+      ]
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "emotional_social",
+      "title": "Do I seem friendly, awkward, or creepy? Meta-perceptions of friendship bids predict social outcomes across the lifespan",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001599?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": [
+        "social",
+        "friendship"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Beyond source: The effects of AI’s multiple roles in persuasion",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002368?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "Beyond ingroup vs. outgroup differentiation: Spontaneous racialized categorization reflects distinct groups",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0022103126001526?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Agentic AI: Philosophical, technical, psychological, and marketplace perspectives on delegated agency",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002265?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "reject",
+      "topic_label": "other",
+      "title": "A reanalysis of eye-tracking evidence for the diagnostic features account",
+      "source": "Journal of Experimental Social Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S002210312600154X?dgcid=rss_sd_all",
+      "matched_ai_terms": [],
+      "matched_social_terms": []
+    }
+  ],
+  "candidates": [
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter Artificial Intelligence Influence",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261506408?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "gender_equality",
+      "title": "Humanlike Self-Enhancement and Self-Protection in Generative Pre-Trained Transformer-Based AI Agents: Of Overclaiming and the Self-Serving Bias",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261499423?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "AI agents"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Flourishing-centered AI: designing AI for the multiple goods and tensions of living well",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2758626?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "“Social” artificial intelligence? When interactions with AI conversational agents feel social and why it matters",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002381?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "AI",
+        "conversational agents"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "mind_acceptance",
+      "title": "The social life of robots: How body, mind, and social roles shape people’s responses to robots",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600240X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "robots"
+      ],
+      "matched_social_terms": [
+        "social"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The search orientation framework: How consumers start, switch, and stop in AI-mediated search",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002113?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of omission and commission errors when using generative AI in behavioral science research",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002319?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of counter-stereotypical AI when it replaces human contact",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002253?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Relating to AI: A relationship-orientation view of its impact on humans",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600237X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "relationship"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "Minds, machines, and medicine: AI technologies across health domains",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002344?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Beyond source: The effects of AI’s multiple roles in persuasion",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002368?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Agentic AI: Philosophical, technical, psychological, and marketplace perspectives on delegated agency",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002265?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": []
+    }
+  ],
+  "failed_sources": []
+}

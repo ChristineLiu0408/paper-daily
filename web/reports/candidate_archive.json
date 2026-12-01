@@ -2,6 +2,2314 @@
   "version": 1,
   "papers": [
     {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "“Social” artificial intelligence? When interactions with AI conversational agents feel social and why it matters",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002381?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "AI",
+        "conversational agents"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "mind_acceptance",
+      "title": "The social life of robots: How body, mind, and social roles shape people’s responses to robots",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600240X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "robots"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter Artificial Intelligence Influence",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261506408?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of omission and commission errors when using generative AI in behavioral science research",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002319?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Risks of counter-stereotypical AI when it replaces human contact",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002253?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Relating to AI: A relationship-orientation view of its impact on humans",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X2600237X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "relationship"
+      ],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "Minds, machines, and medicine: AI technologies across health domains",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002344?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "gender_equality",
+      "title": "Humanlike Self-Enhancement and Self-Protection in Generative Pre-Trained Transformer-Based AI Agents: Of Overclaiming and the Self-Serving Bias",
+      "source": "Personality and Social Psychology Bulletin",
+      "link": "https://journals.sagepub.com/doi/abs/10.1177/01461672261499423?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "AI agents"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Flourishing-centered AI: designing AI for the multiple goods and tensions of living well",
+      "source": "The Journal of Positive Psychology",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/17439760.2026.2758626?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Beyond source: The effects of AI’s multiple roles in persuasion",
+      "source": "Current Opinion in Psychology",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002368?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
+      "watch_ids": [
+        "monthly-top-psychology-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Top Psychology Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "“Using but not saying”: A mixed-methods inquiry into concealed generative AI use in academic research",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004045?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "“It Adds Flavor to It”: The Role of Code‐Switching in a Tourism Destination Chatbot",
+      "source": "Journal of Consumer Behaviour",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/cb.70291?af=R",
+      "matched_ai_terms": [
+        "chatbot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "isSPA-vesicle: AI-assisted structure determination of membrane proteins on vesicles",
+      "source": "PNAS",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620173123?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "organization_work",
+      "title": "Working With Robots: How Robot Proportion in Human-Robot Teams and Robot Anthropomorphism Shape Employee Turnover Intention",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2754402?af=R",
+      "matched_ai_terms": [
+        "robot",
+        "robots",
+        "human-robot",
+        "human–robot",
+        "human—robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "gender_equality",
+      "title": "Why does she say no to AI? Understanding gender differences in intention to use AI through role congruity theory",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004094?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "gender"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Who's at risk? Stratified cognitive exposure to generative AI across the Mexican workforce",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26003982?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2760048?af=R",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "Who Gets to Name the Assistant? Consumer‐Generated Naming as a Buffer Against AI Recommendation Failure",
+      "source": "Psychology & Marketing",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/mar.70241?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "When User Requests are Ambiguous: The Role of Response Explainability in Shaping User Experience with LLM-Based Smart Home Assistants",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2762654?af=R",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "When Sycophantic AI Appears Objective: A Cognitive Appraisal Account of AI-Assisted Research Judgment",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2764014?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "gender_equality",
+      "title": "When GenAI Increases Inequality: Evidence from a University Debating Competition",
+      "source": "Management Science",
+      "link": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2025.01063?af=R",
+      "matched_ai_terms": [
+        "GenAI"
+      ],
+      "matched_social_terms": [
+        "inequality"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "When AI service quality becomes a coping resource: Cognitive–affective appraisal and performance pressure in AI-enabled workplaces",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004057?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "When AI Shows Its Rationale: User-Visible Rationale Styles and the Adoption of AI-Mediated Relational Correction",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755690?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "relational"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Validating the Prompt Engineering Expertise Battery (PEEB) as a Combined Self-Report and Performance-Based Measure for Generative AI",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755692?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Understanding the Role of Beliefs and Actions in Shaping AI Outcomes",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2764581?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Understanding people’s willingness to participate in human-LLM conversational interaction research studies - a scenario study",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002545?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Understanding pedestrian perceptual and behavioral responses to autonomous mobile robot avoidance: The interplay among implicit and explicit cues",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002454?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "robot",
+        "autonomous"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Toward a Neurocognitive Account of CASA: EEG Evidence from Human and ChatGPT-Enabled Social Robot Conversation",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2762653?af=R",
+      "matched_ai_terms": [
+        "ChatGPT",
+        "social robot",
+        "robot"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "gender_equality",
+      "title": "The sound of persuasion: Using generative AI to identify gender gaps in political influence",
+      "source": "PNAS",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615776123?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [
+        "gender"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "The social embeddedness of trust in AI: Insights from AI decision aids in renewable energy siting",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004203?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The rise of the agent economy: Autonomous agent organizations as a new form of economic infrastructure",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004282?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "autonomous"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "The association between different types of anthropomorphism of artificial intelligence service agents and user trust: A three-level meta-analysis",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004361?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The algorithmic athlete: Forecasting socio-technical transformations and human symbiosis with artificial intelligence in elite sports",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004300?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "algorithmic"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The More Incongruent, the More Engaging? How Schema Incongruity of AI‐Generated Short Videos Affects User Engagement Intention",
+      "source": "Journal of Consumer Behaviour",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/cb.70292?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "AI-generated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "The Long-Term Evolution of User Perceptions of Healthcare AI Tools: Dual Trajectories of Cognitive Maturation and Attitudinal Recalibration",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2751912?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The AI scientist in the mirror: Shared flaws, joint remedies",
+      "source": "PNAS",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633303123?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "The AI Metacognitive Calibration Paradox: An Inverted-U Relationship Between User Self-Monitoring and Human–AI Collaborative Performance",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2757497?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [
+        "relationship"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "TaleBridge: An AI-Mediated System for Supporting Perspective Taking and Creative Subjectivity in Children’s Asynchronous Collaborative Storytelling",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2759400?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Socratic AI: A bitter but effective pill for moral enhancement",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003584?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Seeing the forest or the tree: A cross-country comparison of blame and trust in autonomous vehicles after accidents",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26003970?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "autonomous"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Scratch the surface or show the source? Dual pathways of AI disclosure effects on user engagement",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004252?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "disclosure"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Resonance of reason and emotion: Unraveling the psychological mechanisms of employees’ use of generative AI under socio-technical perspectives",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004069?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [
+        "emotion"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Reading emotions in dynamic social scenes: social-cognitive recognition by video-capable multimodal generative artificial intelligence (AI)",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003614?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "AI"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Promise or pitfall? AI adoption and corporate innovation failure",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004008?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Progressive Trajectory-Aware Calibration for Human–AI Handoff in Sales Conversations",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2751302?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "transport_automation",
+      "title": "Physiological Correlates of Passenger-Facing HMI Communication in Automated Driving",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755635?af=R",
+      "matched_ai_terms": [
+        "automated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Perceived Authenticity in GenAI‐Mediated Luxury Services: The Role of Delivery Configuration and Need for Uniqueness (NFU)",
+      "source": "Psychology & Marketing",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/mar.70310?af=R",
+      "matched_ai_terms": [
+        "GenAI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Not Whether but What: A Systematic Review of the Locus of Offloading in Generative AI and Higher-Order Thinking",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2763152?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Not All Students Respond Equally to GAI Guidance: How Field Dependence–Independence Moderates Critical Thinking Behaviors in Human–AI Collaborative Writing",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2757341?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Nine raters, one index: Carrying LLM disagreement into labour-market estimates",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004105?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "Monitoring service operations in digital banking platform ecosystems through theory-guided LLM analytics: Insights into service quality, operational risk, and customer experience",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004191?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Mitigating Information Manipulation of AI Influencers",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2760674?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Misalignment without misbehavior: Cross-level institutional alignment in AI-enabled sociotechnical systems",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004021?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Mindful Generative AI Use: Development and Validation of a Langerian Mindfulness Scale",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2752743?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "MedFlow: Investigating the Accessibility of a Dual-Path AI-Assisted Appointment Registration Interface for Older Adults in Healthcare",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2747494?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Leveraging explainable AI for decision-making in inventory management",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004543?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Large language models for tech mining and technology opportunity analysis: A diffusion of innovation perspective on detecting evolutionary stages of innovative practices using ChatGPT",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004233?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "large language models",
+        "ChatGPT"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Knowledge overestimation or actual knowledge? Dual pathways from algorithmic news use to political participation",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003420?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "algorithmic"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Judging AI, Distancing the Self: Warmth, Competence, and Third-Person Perception of AI Influence",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2759223?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Interactional uncertainty in social chat AI: Cognitive and emotional fatigue underlying use avoidance among older adults",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002569?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "social",
+        "emotional"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Human–AI risk decision-making: The effects of risk-taking tendency and transparency design",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002521?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "How communicating an AI’s relational risk influences trust perceptions in AI-assisted decision-making",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002466?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "relational"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "organization_work",
+      "title": "How artificial intelligence reshapes the exploratory innovation effects of intra-firm inventor collaboration networks",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004112?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "How Do Users Organize Prompting Workflows in Human–AI Collaboration? A Process Mining Analysis of AI Literacy-Based Strategy Patterns",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2758472?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Harness design matters for AI capabilities in mathematics",
+      "source": "PNAS",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2627448123?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail",
+      "source": "Management Science",
+      "link": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2026.00623?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Generative AI as assistant or companion? A dual-path model of health information-seeking and AI-generated advice adoption intentions",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003663?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI",
+        "AI-generated"
+      ],
+      "matched_social_terms": [
+        "companion"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Gatekeeper governance: A responsive approach to the governance of AI",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004264?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "From friction to synergy: How Green–Artificial intelligence convergence shapes regional green total factor productivity in China",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004082?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "From forecasting to scenario foresight: A model-assisted approach to human–machine coupling futures",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004136?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "human-machine",
+        "human–machine",
+        "human—machine"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "From exponential extrapolation to regime-aware foresight: A Cognitive Scaling Framework for long-run AI progress",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004257?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "From Vibe to Code—and Back: Lexical Oscillation in the Formation of Design Intent with Generative AI",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755250?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Faster But Not Smarter? Exploration of Temporal Aspects of AI Explanations",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2760670?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "External Chat or Editor-Integrated? An Empirical Study of AI-Assisted Workflows for Novice Game Development",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2752742?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "Exploring process collapse and compensatory behavior: Profiling and scaffolding help-seeking with an AI tutor",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002557?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Evaluating AI Alignment in LLMs: Output Analysis of Value Priorities Across 75 Models with Human Benchmarking",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755127?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "LLMs"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Does AI-Generated Content Reduce Cognitive Load? A Comparative Examination of Instructional Materials Using Eye Tracking, Galvanic Skin Response, and Usability Measures",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755685?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "AI-generated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Divination by prompt: LLM-mediated Xuanxue on Chinese social media",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003699?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Different Strokes for Different Folks: Exploring Algorithmic Fairness and Trust in Generative Artificial Intelligence",
+      "source": "Psychology & Marketing",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/mar.70306?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence",
+        "algorithmic"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Different Logics, Similar Intentions: Heterogeneity in How Employees Evaluate AI Adoption",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2758475?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Detected but Not Identified: A Source-Side Cultural-Cognitive Framework for AI-Mediated Simultaneous Interpreting",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2761163?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Designing human-centered generative AI for older adults: Understanding personalization and credibility across interaction contexts",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003572?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Designing Sidewalks for Human-Robot Coexistence: How Spatial Separation Affects Pedestrian Acceptance of Public Mobile Robots",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2762658?af=R",
+      "matched_ai_terms": [
+        "robot",
+        "robots",
+        "human-robot",
+        "human–robot",
+        "human—robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "emotional_social",
+      "title": "Decoding AI empathy across generations: how perceived agency and effort shape the sincerity gap",
+      "source": "International Journal of Human-Computer Studies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1071581926002442?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "empathy"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Conversational Artificial Intelligence in Community Care: A Scoping Review",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2751902?af=R",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "CollaGraph: Mediating Human-AI Co-Creation of Interactive Mathematical Visualization through Structured Shared Context",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2744518?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Cognitive Scaffold or Neural Crutch? An fNIRS Analysis of Self-Reported Generative AI Dependency and Cognitive Performance from Controlled Tasks and GAI-Mediated Reading Comprehension: How Interaction Strategies Mediate Prefrontal Oxygenation and Performance",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2751787?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "Cognitive Load in Generative AI-Supported Learning in Higher Education: A Systematic Review",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2755707?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Co-Creating Value with Generative AI in Later Life: A Qualitative Diary Study of Older Adults’ Everyday Appropriation",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2762689?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "Clarification Design for E-Commerce Service Chatbots: Effects of Interaction Mode and Personalization on Task Efficiency and User Experience",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2758548?af=R",
+      "matched_ai_terms": [
+        "chatbots"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "CHIME: An Interruptive Chatbot for Supporting Marginalized Voices in Group Chats",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2759213?af=R",
+      "matched_ai_terms": [
+        "chatbot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Building vs buying GenAI: A techno-economic framework and policy reflections",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004070?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "GenAI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Broad-spectrum diversity and local homogeneity: A semantic evolution network analysis of artificial intelligence-generated content",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004215?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Bounded Adaptive Agency in Intelligent Products: Designing Scope, Control, and Non-Intrusion in Human-AI Interaction",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2758562?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "Beyond curiosity: Habit and organizational learning capability as predictors of shadow AI",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003407?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003778?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Avoiding the AI knowledge trap: A simulation-based forecast of entry-level automation, talent pipelines, and innovation capacity",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S004016252600418X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "automation"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "gender_equality",
+      "title": "Automating inequality? Gender bias in AI-mediated labor markets",
+      "source": "PNAS",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2534118123?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "gender",
+        "inequality"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Automated algorithms for data-driven press releases on transportation emissions for climate communication",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X2600401X?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "automated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Assessing the role of artificial intelligence in urban decarbonization: Evidence from E7 emerging economies",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004288?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "organization_work",
+      "title": "Artificial intelligence and employee well-being: A self-determination theory perspective on motivational and stress pathways",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004506?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "artificial intelligence"
+      ],
+      "matched_social_terms": [
+        "well-being"
+      ],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "An immigrant advantage in ChatGPT adoption? Decomposing nativity gaps in awareness, use, and perceived helpfulness",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004100?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "ChatGPT"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AiDA: Supporting Design Intent Continuity in Human-AI Co-Creation for Fashion Design",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2764460?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "After AI checks, who consolidates? Responsibility allocation in human–GenAI inquiry",
+      "source": "Computers in Human Behavior",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003754?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "GenAI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-supported judgment, Entrepreneurial alertness, and sustainable opportunity recognition in Saudi ventures",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004148?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-enabled UAV communication systems and sustainable digital transformation: A meta-analysis across developmental contexts",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004646?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "organization_work",
+      "title": "AI-driven job displacement in the United States: A digital-infrastructure-constrained simulation",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004312?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI",
+        "AI-driven"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-Induced Technostress in Human–Computer Interaction: A Systematic Review and Conceptual Framework of Stressors, Consequences, and Mitigation Pathways",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2762686?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-computer",
+        "human–computer",
+        "human—computer"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-Assisted Visual Search: Effects of Cueing Method and Display Type on Detection, Compliance, and Skill Retention",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2759214?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "AI specialization and digitally deliverable service exports: Evidence from OECD countries",
+      "source": "Technology in Society",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26004197?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "consumer_marketing",
+      "title": "AI as Psychological Surrogate in Consumer Search: A Conceptual Framework and Future Research Directions",
+      "source": "Psychology & Marketing",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/mar.70308?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI Speaker Use and Happiness: Conditional Pathways Through Connectedness and Perceived Isolation",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2761117?af=R",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "organization_work",
+      "title": "AI Is Not an Employee: Workplace Mental Models and the Context Discovery Gap in Human-AI Interaction",
+      "source": "International Journal of Human-Computer Interaction",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2757414?af=R",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "A matter of course or controversy: Balancing AI expertise and domain experience in “AI for science”",
+      "source": "Technological Forecasting and Social Change",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0040162526004245?dgcid=rss_sd_all",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
+      "watch_ids": [
+        "monthly-applied-ai-journal-watch"
+      ],
+      "watch_names": [
+        "Monthly Applied AI Journal Watch"
+      ]
+    },
+    {
       "relevance_label": "AI",
       "topic_label": "other",
       "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
@@ -767,15 +3075,15 @@
     {
       "relevance_label": "AI",
       "topic_label": "other",
-      "title": "The machine between us: How AI shapes the way we speak",
+      "title": "The search orientation framework: How consumers start, switch, and stop in AI-mediated search",
       "source": "Current Opinion in Psychology",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002216?dgcid=rss_sd_all",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002113?dgcid=rss_sd_all",
       "matched_ai_terms": [
         "AI"
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:53.289690+00:00",
-      "last_captured_at": "2026-11-01T03:01:53.289690+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
       "watch_ids": [
         "monthly-top-psychology-journal-watch"
       ],
@@ -786,9 +3094,9 @@
     {
       "relevance_label": "AI",
       "topic_label": "other",
-      "title": "The Search Orientation Framework: How Consumers Start, Switch, and Stop in AI-Mediated Search",
+      "title": "The machine between us: How AI shapes the way we speak",
       "source": "Current Opinion in Psychology",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002113?dgcid=rss_sd_all",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002216?dgcid=rss_sd_all",
       "matched_ai_terms": [
         "AI"
       ],
@@ -887,7 +3195,7 @@
     {
       "relevance_label": "AI",
       "topic_label": "mind_acceptance",
-      "title": "Agentic AI: Philosophical, Technical, Psychological, and Marketplace Perspectives on Delegated Agency",
+      "title": "Agentic AI: Philosophical, technical, psychological, and marketplace perspectives on delegated agency",
       "source": "Current Opinion in Psychology",
       "link": "https://www.sciencedirect.com/science/article/pii/S2352250X26002265?dgcid=rss_sd_all",
       "matched_ai_terms": [
@@ -895,7 +3203,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:53.289690+00:00",
-      "last_captured_at": "2026-11-01T03:01:53.289690+00:00",
+      "last_captured_at": "2026-12-01T12:51:57.860364+00:00",
       "watch_ids": [
         "monthly-top-psychology-journal-watch"
       ],
@@ -1061,7 +3369,7 @@
     {
       "relevance_label": "AI",
       "topic_label": "other",
-      "title": "Who embraces, who uses, who questions? the global reception of ChatGPT across six continents",
+      "title": "Who embraces, who uses, who questions? The global reception of ChatGPT across six continents",
       "source": "Technology in Society",
       "link": "https://www.sciencedirect.com/science/article/pii/S0160791X26003301?dgcid=rss_sd_all",
       "matched_ai_terms": [
@@ -1069,7 +3377,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -1619,7 +3927,7 @@
     {
       "relevance_label": "high",
       "topic_label": "emotional_social",
-      "title": "Repairing the Lover: Relational Breakdown and Restoration in Human–AI Romantic Interaction",
+      "title": "Repairing the lover: Relational breakdown and restoration in human–AI romantic interaction",
       "source": "Computers in Human Behavior",
       "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003201?dgcid=rss_sd_all",
       "matched_ai_terms": [
@@ -1635,7 +3943,7 @@
         "relational"
       ],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -1893,7 +4201,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -1950,7 +4258,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -2096,7 +4404,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -2107,7 +4415,7 @@
     {
       "relevance_label": "AI",
       "topic_label": "other",
-      "title": "Generative Artificial Intelligence Use and Inappropriate Parenting Behaviors: Findings From a Nationwide Survey",
+      "title": "Generative artificial intelligence use and inappropriate parenting behaviors: Findings from a nationwide survey",
       "source": "Computers in Human Behavior",
       "link": "https://www.sciencedirect.com/science/article/pii/S0747563226003304?dgcid=rss_sd_all",
       "matched_ai_terms": [
@@ -2115,7 +4423,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -2518,7 +4826,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -2702,7 +5010,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -3034,7 +5342,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-11-01T03:01:46.902761+00:00",
-      "last_captured_at": "2026-11-01T03:01:46.902761+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -10139,7 +12447,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -10238,7 +12546,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -10743,7 +13051,7 @@
         "equal"
       ],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -11020,7 +13328,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -11079,7 +13387,7 @@
         "closeness"
       ],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -11319,7 +13627,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -11599,7 +13907,7 @@
         "emotional"
       ],
       "first_captured_at": "2026-09-01T02:29:11.961098+00:00",
-      "last_captured_at": "2026-09-01T02:29:11.961098+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -17405,7 +19713,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-08-01T01:48:01.126513+00:00",
-      "last_captured_at": "2026-08-01T01:48:01.126513+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -17467,7 +19775,7 @@
         "emotional"
       ],
       "first_captured_at": "2026-08-01T01:48:01.126513+00:00",
-      "last_captured_at": "2026-08-01T01:48:01.126513+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -17566,7 +19874,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-08-01T01:48:01.126513+00:00",
-      "last_captured_at": "2026-08-01T01:48:01.126513+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -17606,7 +19914,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-08-01T01:48:01.126513+00:00",
-      "last_captured_at": "2026-08-01T01:48:01.126513+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
@@ -17667,7 +19975,7 @@
       ],
       "matched_social_terms": [],
       "first_captured_at": "2026-08-01T01:48:01.126513+00:00",
-      "last_captured_at": "2026-08-01T01:48:01.126513+00:00",
+      "last_captured_at": "2026-12-01T12:51:51.190599+00:00",
       "watch_ids": [
         "monthly-applied-ai-journal-watch"
       ],
