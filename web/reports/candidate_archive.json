@@ -4,6 +4,1266 @@
     {
       "relevance_label": "AI",
       "topic_label": "other",
+      "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12850v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16472v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18514v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.16012v1",
+      "matched_ai_terms": [
+        "AI",
+        "voice assistant"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14424v1",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17122v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17166v1",
+      "matched_ai_terms": [
+        "robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "mind_acceptance",
+      "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14714v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.13852v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.15240v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16198v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14917v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.18410v1",
+      "matched_ai_terms": [
+        "LLM",
+        "automated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.13802v1",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17588v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Team Navigator: An LLM-powered Facilitator for Group Deliberation in Multidisciplinary Team Meetings",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12369v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12466v1",
+      "matched_ai_terms": [
+        "robot",
+        "human-robot",
+        "human–robot",
+        "human—robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.17741v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Strategic Games and Algorithmic Secrecy",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16831v1",
+      "matched_ai_terms": [
+        "algorithmic"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.15248v1",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Social touch from a humanoid robot can modulate medial frontal negativity",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14267v1",
+      "matched_ai_terms": [
+        "robot"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16546v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.17306v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.15301v1",
+      "matched_ai_terms": [
+        "large language models"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "ReCAT: Recalibrating LLM Confidence on African-Language Tasks",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12449v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.18116v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.15326v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14499v1",
+      "matched_ai_terms": [
+        "LLMs"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.16227v2",
+      "matched_ai_terms": [
+        "AI",
+        "AI agent"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18821v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "gender_equality",
+      "title": "Media Bias Across (European) Online News: A Large-Scale Automated Analysis",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16636v1",
+      "matched_ai_terms": [
+        "automated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18582v1",
+      "matched_ai_terms": [
+        "LLMs"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Leviosa: Familiar Symbols as an Embodiment-Agnostic Language for Robot Tasking in XR",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14808v1",
+      "matched_ai_terms": [
+        "robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.14092v1",
+      "matched_ai_terms": [
+        "LLMs"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Ideation Before Articulation: Generative AI, Gatekeeping, and Freedom of Expression",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.13094v1",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.17801v1",
+      "matched_ai_terms": [
+        "AI",
+        "autonomous"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14610v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "HPV vaccine hesitancy in Reddit discussions before, during, and after the COVID-19 pandemic: An analysis using large language models",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.17620v1",
+      "matched_ai_terms": [
+        "large language models"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "gender_equality",
+      "title": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.16370v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "gender"
+      ],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14553v1",
+      "matched_ai_terms": [
+        "robot",
+        "human-robot",
+        "human–robot",
+        "human—robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.16809v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.14109v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.13140v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Designing participatory AI for pregnancy information seeking across personal networks and social media",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.16152v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Deployment-Oriented Uncertainty Quantification Should be Designed Around the Human-AI-UQ Interaction and its Downstream Consequences",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18563v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "high",
+      "topic_label": "other",
+      "title": "Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.15436v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [
+        "social"
+      ],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17771v1",
+      "matched_ai_terms": [
+        "large language models"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "education_learning",
+      "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.14118v1",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.18038v1",
+      "matched_ai_terms": [
+        "chatbots"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14702v1",
+      "matched_ai_terms": [
+        "LLMs"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.18624v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12447v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "governance_society",
+      "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14487v1",
+      "matched_ai_terms": [
+        "robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "transport_automation",
+      "title": "Autonomous Driving as Physical AI Coach for High-Performance Driving",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.14212v1",
+      "matched_ai_terms": [
+        "AI",
+        "autonomous"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.13946v1",
+      "matched_ai_terms": [
+        "LLMs",
+        "automated"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.15599v2",
+      "matched_ai_terms": [
+        "AI",
+        "generative AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Application Papers in the Age of AI: Towards Greater Impact in the Domain Sciences",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12247v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study",
+      "source": "arXiv cs.CY",
+      "link": "http://arxiv.org/abs/2612.13930v1",
+      "matched_ai_terms": [
+        "LLM"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "health_mental_health",
+      "title": "Addressing AI-Associated Delusions: Perspectives from Clinical and Lived Experience Experts",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17636v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "Adaptive Event Detection and Communication for Multi-Robot Supervision",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.17858v1",
+      "matched_ai_terms": [
+        "robot"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.12747v1",
+      "matched_ai_terms": [
+        "AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18618v1",
+      "matched_ai_terms": [
+        "AI",
+        "AI-augmented"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
+      "title": "\"I Know My Method, but Not How to Show It\": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring",
+      "source": "arXiv cs.HC",
+      "link": "http://arxiv.org/abs/2612.18193v1",
+      "matched_ai_terms": [
+        "AI",
+        "human-AI",
+        "Human-AI",
+        "human–AI",
+        "Human–AI",
+        "human—AI",
+        "Human—AI"
+      ],
+      "matched_social_terms": [],
+      "first_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "last_captured_at": "2026-12-14T09:43:36.655522+00:00",
+      "watch_ids": [
+        "weekly-conference-preprint-watch"
+      ],
+      "watch_names": [
+        "Weekly Conference & Preprint Watch"
+      ]
+    },
+    {
+      "relevance_label": "AI",
+      "topic_label": "other",
       "title": "Workers shift their views and pay more when AI chatbots pander to their values",
       "source": "arXiv cs.CY",
       "link": "http://arxiv.org/abs/2612.00670v1",

@@ -52,16 +52,28 @@
       "watch_id": "weekly-conference-preprint-watch",
       "part_name": "Weekly Conference & Preprint Watch",
       "frequency": "weekly",
-      "period": "2026-12-07",
+      "period": "2026-12-14",
       "scope": "preprints",
-      "generated_at": "2026-12-07T02:55:25.774769+00:00",
-      "candidate_count": 51,
-      "markdown": "weekly-conference-preprint-watch/2026-12-07-preprints.md",
-      "json": "weekly-conference-preprint-watch/2026-12-07-preprints.json",
-      "xlsx": "weekly-conference-preprint-watch/2026-12-07-preprints_all.xlsx"
+      "generated_at": "2026-12-14T09:43:36.655522+00:00",
+      "candidate_count": 63,
+      "markdown": "weekly-conference-preprint-watch/2026-12-14-preprints.md",
+      "json": "weekly-conference-preprint-watch/2026-12-14-preprints.json",
+      "xlsx": "weekly-conference-preprint-watch/2026-12-14-preprints_all.xlsx"
     }
   ],
   "history": [
+    {
+      "watch_id": "weekly-conference-preprint-watch",
+      "part_name": "Weekly Conference & Preprint Watch",
+      "frequency": "weekly",
+      "period": "2026-12-14",
+      "scope": "preprints",
+      "generated_at": "2026-12-14T09:43:36.655522+00:00",
+      "candidate_count": 63,
+      "markdown": "weekly-conference-preprint-watch/2026-12-14-preprints.md",
+      "json": "weekly-conference-preprint-watch/2026-12-14-preprints.json",
+      "xlsx": "weekly-conference-preprint-watch/2026-12-14-preprints_all.xlsx"
+    },
     {
       "watch_id": "weekly-conference-preprint-watch",
       "part_name": "Weekly Conference & Preprint Watch",
